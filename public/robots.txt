@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wheelpowerautoshop.com/sitemap.xml
+Sitemap: https://wheelpower.ph/sitemap-index.xml
